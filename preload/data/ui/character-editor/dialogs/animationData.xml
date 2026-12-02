@@ -23,28 +23,13 @@
         <number-stepper id="animFrameRate" step="1" width="100%" verticalAlign="center" tooltip="The Animations Frame Rate."/>
 
         <label text="Flip X: " style="padding: 2px;" verticalAlign="center" />
-        <option-stepper id="animFlipX" width="100%" verticalAlign="center"> 
-            <data>
-                <item text="True" id="true" />
-                <item text="False" id="false" />
-            </data>
-        </option-stepper>
+        <checkbox id="animFlipX" width="100%" verticalAlign="center" />
 
         <label text="Is Pixel: " style="padding: 2px;" verticalAlign="center" />
-        <option-stepper id="animIsPixel" width="100%" verticalAlign="center"> 
-            <data>
-                <item text="True" id="true" />
-                <item text="False" id="false" />
-            </data>
-        </option-stepper>
+        <checkbox id="animIsPixel" width="100%" verticalAlign="center" />
 
         <label text="Looped: " style="padding: 2px;" verticalAlign="center" />
-        <option-stepper id="animLooped" width="100%" verticalAlign="center"> 
-            <data>
-                <item text="True" id="true" />
-                <item text="False" id="false" />
-            </data>
-        </option-stepper>
+        <checkbox id="animLooped" width="100%" verticalAlign="center" />
     </grid>
     <hbox width="100%" horizontalAlign="right">
         <button id="cancelAnimationButton" text="Cancel" />

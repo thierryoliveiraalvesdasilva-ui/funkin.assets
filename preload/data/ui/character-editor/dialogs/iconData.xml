@@ -23,28 +23,13 @@
         	<number-stepper id="iconScaleStepper" min="0" step="0.1" width="100%" verticalAlign="center"/>
 
 			<label text="Flip X: " style="padding: 2px;" verticalAlign="center" />
-			<option-stepper id="iconFlipX" width="100%" verticalAlign="center"> 
-				<data>
-					<item text="True" id="true" />
-					<item text="False" id="false" />
-				</data>
-			</option-stepper>
+			<checkbox id="iconFlipX" width="100%" verticalAlign="center" />
 
 			<label text="Is Pixel: " style="padding: 2px;" verticalAlign="center" />
-			<option-stepper id="iconIsPixel" width="100%" verticalAlign="center"> 
-				<data>
-					<item text="True" id="true" />
-					<item text="False" id="false" />
-				</data>
-			</option-stepper>
+			<checkbox id="iconIsPixel" width="100%" verticalAlign="center" />
 
 			<label text="Should Bop: " style="padding: 2px;" verticalAlign="center" />
-			<option-stepper id="iconShouldBop" width="100%" verticalAlign="center"> 
-				<data>
-					<item text="True" id="true" />
-					<item text="False" id="false" />
-				</data>
-			</option-stepper>
+			<checkbox id="iconShouldBop" width="100%" verticalAlign="center" />
 		</grid>
 	</hbox>
 	<hbox width="100%" horizontalAlign="right">

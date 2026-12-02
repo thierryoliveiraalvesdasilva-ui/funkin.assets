@@ -10,12 +10,7 @@
         <textfield id="charStartAnim" placeholder="idle " width="100%" verticalAlign="center" />
 
         <label text="Render Type: " style="padding: 2px;" verticalAlign="center" />
-        <option-stepper id="charRenderTypeStepper" width="100%" verticalAlign="center"> 
-            <data>
-                <item text="Sparrow" id="sparrow" />
-                <item text="Texture Atlas" id="animateatlas" />
-            </data>
-        </option-stepper>
+        <option-stepper id="charRenderTypeStepper" width="100%" verticalAlign="center" />
 
         <label text="Scale:" style="padding: 2px;" verticalAlign="center" />
         <number-stepper id="charScaleStepper" min="0" step="0.1" width="100%" verticalAlign="center"/>
@@ -39,20 +34,10 @@
         <number-stepper id="charSingTime" min="0" step="1" width="100%" verticalAlign="center"/>
 
         <label text="Flip X: " style="padding: 2px;" verticalAlign="center" />
-        <option-stepper id="charFlipX" width="100%" verticalAlign="center" tooltip="This does not change the preview because it breaks offsets."> 
-            <data>
-                <item text="True" id="true" />
-                <item text="False" id="false" />
-            </data>
-        </option-stepper>
+        <checkbox id="charFlipX" width="100%" verticalAlign="center" tooltip="This does not change the preview because it breaks offsets." />
 
         <label text="Is Pixel: " style="padding: 2px;" verticalAlign="center" />
-        <option-stepper id="charIsPixel" width="100%" verticalAlign="center"> 
-            <data>
-                <item text="True" id="true" />
-                <item text="False" id="false" />
-            </data>
-        </option-stepper>
+        <checkbox id="charIsPixel" width="100%" verticalAlign="center" />
     </grid>
 
     <spacer height="2" />
